@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "meta": {
+    "slug": "vukasin",
+    "title": "Vukašin Lukić | Portfolio"
+  },
+  "profile": {
+    "name": "Vukašin Lukić",
+    "headline": "Full-stack development & applied AI",
+    "bio": "I study Information Systems and Technologies at the Faculty of Organizational Sciences in Belgrade. Alongside my internship at Comtrade 360, I’m exploring how machine learning can help developers build and test software.",
+    "location": "Belgrade, Serbia",
+    "avatar": "/assets/vukasin.webp"
+  },
+  "theme": {
+    "colors": {
+      "background": "#101010",
+      "surface": "#1A1A1A",
+      "text": "#FFFFFF",
+      "primary": "#C3FF50",
+      "accent": "#C3FF50"
+    },
+    "fonts": {
+      "heading": "SPACE_GROTESK",
+      "body": "INTER"
+    },
+    "navVariant": "floating",
+    "radius": 6,
+    "motion": "EXPRESSIVE"
+  },
+  "sections": [
+    {
+      "key": "hero",
+      "type": "HERO",
+      "variant": "centered",
+      "content": {
+        "heading": "Vukašin Lukić",
+        "subheading": "I build web applications and experiment with machine learning.",
+        "cta": {
+          "label": "View projects",
+          "href": "#projects"
+        }
+      },
+      "animation": "STAGGER"
+    },
+    {
+      "key": "about",
+      "type": "ABOUT",
+      "variant": "with-image",
+      "title": "About",
+      "content": {
+        "text": "I study Information Systems and Technologies at the Faculty of Organizational Sciences in Belgrade. Alongside my internship at Comtrade 360, I’m exploring how machine learning can help developers build and test software.",
+        "image": "/assets/vukasin.webp"
+      },
+      "animation": "FADE_UP"
+    },
+    {
+      "key": "projects",
+      "type": "PROJECTS",
+      "variant": "bento",
+      "animation": "STAGGER",
+      "title": "Selected work",
+      "content": {
+        "limit": 9
+      }
+    },
+    {
+      "key": "skills",
+      "type": "SKILLS",
+      "variant": "chips",
+      "title": "Skills",
+      "content": {
+        "groups": [
+          {
+            "name": "Frontend",
+            "items": [
+              "React",
+              "Next.js",
+              "TypeScript",
+              "Tailwind CSS"
+            ]
+          },
+          {
+            "name": "Backend & tools",
+            "items": [
+              "Python",
+              "PostgreSQL",
+              "Docker",
+              "Git"
+            ]
+          },
+          {
+            "name": "AI & data",
+            "items": [
+              "LangChain",
+              "Ollama",
+              "scikit-learn",
+              "LightGBM",
+              "pandas"
+            ]
+          }
+        ]
+      },
+      "animation": "STAGGER"
+    },
+    {
+      "key": "contact",
+      "type": "CONTACT",
+      "variant": "card",
+      "title": "Contact",
+      "content": {
+        "links": [
+          {
+            "platform": "github",
+            "url": "https://github.com/VukasinLukic"
+          },
+          {
+            "platform": "linkedin",
+            "url": "https://www.linkedin.com/in/vukasinlukicc"
+          }
+        ]
+      },
+      "animation": "FADE"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Fortfolio",
+      "description": "Our team built a visual portfolio editor. A single JSON file carries the content, layout and theme from the editor to a static website.",
+      "image": "/assets/fortfolio.webp",
+      "tags": [
+        "Next.js",
+        "TypeScript",
+        "PostgreSQL"
+      ],
+      "links": {
+        "repo": "https://github.com/elab-development/seminarski-rad-20230342"
+      },
+      "featured": true
+    },
+    {
+      "title": "PavePatrol",
+      "description": "Our UNIHACK 2025 finalist project uses smartphone sensors to detect potholes, reports their location and severity to the city, and uses the Gemini API to plan repairs. I led the team.",
+      "image": "/assets/pavepatrol.webp",
+      "tags": [
+        "UNIHACK 2025",
+        "React Native",
+        "Gemini API"
+      ],
+      "links": {
+        "repo": "https://github.com/VukasinLukic/uni-Hackathon"
+      }
+    },
+    {
+      "title": "VukixAI",
+      "description": "A command-line coding assistant that runs a local LLM through Ollama, so code never leaves the machine. Answers cite the exact file and lines.",
+      "image": "/assets/vukixai.webp",
+      "tags": [
+        "Python",
+        "LangChain",
+        "Ollama"
+      ],
+      "links": {
+        "repo": "https://github.com/VukasinLukic/VukixAI-agent.v1"
+      }
+    },
+    {
+      "title": "4Sports",
+      "description": "A platform for running a sports club: members, payments, attendance and the training calendar in one place. I co-founded it.",
+      "image": "/assets/4sports.webp",
+      "tags": [
+        "Next.js",
+        "TypeScript",
+        "Firebase"
+      ],
+      "links": {
+        "repo": "https://github.com/VukasinLukic/4sports",
+        "live": "https://4sports-kappa.vercel.app"
+      }
+    },
+    {
+      "title": "Velve",
+      "description": "A mobile platform for swapping second-hand clothes, built with Teodora Jovanovac.",
+      "image": "/assets/velve.webp",
+      "tags": [
+        "React Native",
+        "MongoDB"
+      ],
+      "links": {
+        "repo": "https://github.com/teodorajovanovac/velve"
+      }
+    },
+    {
+      "title": "Claims forecasting",
+      "description": "A model that predicts how many claims a car insurance policy will have per year. On 678K policies, LightGBM cut holdout Poisson deviance by 8.8% against the baseline.",
+      "image": "/assets/claims-forecasting.webp",
+      "tags": [
+        "Python",
+        "LightGBM",
+        "scikit-learn"
+      ],
+      "links": {
+        "repo": "https://github.com/VukasinLukic/claims-frequency-forecasting"
+      }
+    },
+    {
+      "title": "JBL Concept Real Estate",
+      "description": "A bilingual website for a Belgrade real estate agency, with property listings and location search. Built as part of the Ajsa Soft team.",
+      "image": "/assets/jbl-concept.webp",
+      "tags": [
+        "React",
+        "TypeScript"
+      ],
+      "links": {
+        "live": "https://jblconcept.rs/"
+      }
+    },
+    {
+      "title": "Gala Medica",
+      "description": "A website for a gynecology clinic in Belgrade that presents its services and team and makes it easy to get in touch. Built as part of the Ajsa Soft team.",
+      "image": "/assets/gala-medica.webp",
+      "tags": [
+        "Next.js",
+        "TypeScript"
+      ],
+      "links": {
+        "live": "https://www.galamedica.rs/"
+      }
+    },
+    {
+      "title": "Exam prep quiz",
+      "description": "A study app that turns question sets into interactive quizzes, tracks the score and brings back missed questions. Made with Teodora Jovanovac.",
+      "image": "/assets/exam-quiz.webp",
+      "tags": [
+        "React",
+        "TypeScript"
+      ],
+      "links": {
+        "repo": "https://github.com/teodorajovanovac/ucenjeappp",
+        "live": "https://ucenjeappp.vercel.app"
+      }
+    }
+  ]
+}

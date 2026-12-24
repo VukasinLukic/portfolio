@@ -1,0 +1,27 @@
+/* Tailwind skenira ceo engine, jer klase komponenti zive ovde, a ne u aplikaciji */
+@import "../vendor/magicui/magicui.css";
+@source "../";
+
+/* podrazumevane vrednosti; ThemeProvider ih menja za svaki portfolio */
+@theme {
+    --color-background: #ffffff;
+    --color-surface: #f5f5f5;
+    --color-text: #111111;
+    --color-primary: #3b5bdb;
+    --color-accent: #f08c00;
+    --font-heading: ui-sans-serif, system-ui, sans-serif;
+    --font-body: ui-sans-serif, system-ui, sans-serif;
+    --radius-theme: 12px;
+    --spacing-section: 5rem;
+    
+    --animate-aurora: aurora 14s ease-in-out infinite alternate;
+
+    @keyframes aurora {
+        from {
+            transform: translate(-10%, -5%) scale(1);
+        }
+        to {
+            transform: translate(10%, 5%) scale(1.15);
+        }
+    }
+}
